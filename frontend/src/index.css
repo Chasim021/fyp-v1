@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@config "../tailwind.config.js";
+
+@theme {
+  --color-brand-50: #eef4ff;
+  --color-brand-500: #2F6FED;
+  --color-brand-600: #2563eb;
+  --color-brand-700: #1B2A4A;
+}
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900 antialiased;
+  }
+}
